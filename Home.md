@@ -15,3 +15,7 @@
 
 * dev tool -> settings -> network -> Disable cache
 
+* chrome://flags/ -> cool place to visit
+
+
+
