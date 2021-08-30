@@ -7,6 +7,11 @@
 3) click Customize and control Google Chrome Customize and control Google Chrome and then select More Tools > Developer Tools.
 
 #### Imp Console command : 
-copy(document.getElementsByTagName('html')[0].outerHTML)
-sources->snippet is helpful to create the useful list of commands and execute it on demand
+* copy(document.getElementsByTagName('html')[0].outerHTML)
+
+* sources->snippet is helpful to create the useful list of commands and execute it on demand
+
+* while dev tool is open , right click the refresh to get a option of hard reset or clear cache refresh
+
+* dev tool -> settings -> network -> Disable cache
 
