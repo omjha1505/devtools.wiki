@@ -8,3 +8,5 @@
 
 #### Imp Console command : 
 copy(document.getElementsByTagName('html')[0].outerHTML)
+sources->snippet is helpful to create the useful list of commands and execute it on demand
+
