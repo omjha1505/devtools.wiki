@@ -17,5 +17,7 @@
 
 * chrome://flags/ -> cool place to visit
 
+* ngrok : can be used to tunnel the localhost  to WWW
+
 
 
